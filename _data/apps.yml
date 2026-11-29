@@ -64,3 +64,46 @@
     days, then by month. Reminders arrive when you want them, and Home and Lock
     Screen widgets show who's next. Add birthdays by hand for people who aren't in
     your contacts. Your contacts never leave your device.
+
+- slug: sola-reader
+  name_de: Sola Reader
+  name_en: Sola Reader
+  accent: "#4A7A12"
+  accent_dark: "#A6D86A"
+  repo: https://github.com/fiddlehead-apps/app_reader
+  platforms_de: iPhone und iPad
+  platforms_en: iPhone and iPad
+  tagline_de: Lies deine Markdown-Notizen – als Baum, schön dargestellt.
+  tagline_en: Read your Markdown notes – as a tree, beautifully rendered.
+  description_de: >-
+    Zeigt einen Ordner mit Markdown-Notizen als Baum, ob in iCloud Drive oder auf
+    deinem Gerät, und stellt jede Notiz schön dar – mit Tabellen, Aufgabenlisten,
+    Code und Bildern. Links zwischen Notizen und Wiki-Links funktionieren, Suche,
+    angeheftete und zuletzt geöffnete Notizen inklusive. Die App liest nur und
+    verändert nie eine Datei.
+  description_en: >-
+    Shows a folder of Markdown notes as a tree, in iCloud Drive or on your device,
+    and renders every note beautifully – with tables, task lists, code and images.
+    Links between notes and wiki links work, with search, pinned and recently
+    opened notes included. The app only reads and never changes a file.
+
+- slug: sola-scanner
+  name_de: Sola Scanner
+  name_en: Sola Scanner
+  accent: "#0B8A7E"
+  accent_dark: "#4FD6C2"
+  repo: https://github.com/fiddlehead-apps/app_scanner
+  platforms_de: iPhone und iPad
+  platforms_en: iPhone and iPad
+  tagline_de: Scanne Papier zu durchsuchbaren PDFs – benannt und abgelegt.
+  tagline_en: Scan paper to searchable PDFs – named and filed.
+  description_de: >-
+    Scannt Briefe, Rechnungen und Belege mit der Kamera und speichert sie als
+    durchsuchbare PDFs in einem Ordner deiner Wahl. Apple Intelligence liest Titel,
+    Absender, Datum und Betrag und benennt die Datei nach deiner Vorlage. Auch Fotos
+    und vorhandene PDFs lassen sich aufbereiten. Alles läuft auf deinem Gerät.
+  description_en: >-
+    Scans letters, invoices and receipts with the camera and saves them as
+    searchable PDFs in a folder you choose. Apple Intelligence reads title, sender,
+    date and amount and names the file after your template. Photos and existing PDFs
+    can be cleaned up too. Everything runs on your device.
