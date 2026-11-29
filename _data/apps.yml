@@ -7,18 +7,18 @@
   accent: "#D2621A"
   accent_dark: "#FFA25E"
   repo: https://github.com/fiddlehead-apps/app_tracker
-  platforms_de: iPhone und Apple Watch
-  platforms_en: iPhone and Apple Watch
+  platforms_de: iPhone, iPad und Apple Watch
+  platforms_en: iPhone, iPad and Apple Watch
   tagline_de: Zähl und verfolge, was dir wichtig ist – schnell und ohne Schnickschnack.
   tagline_en: Count and track what matters to you – quick and simple.
   description_de: >-
     Wasser, Kaffee, Schlaf, Sport, Stimmung oder alles andere. Leg eigene Tracker
-    mit eigenen Feldern an oder starte mit einer von 21 Vorlagen und trag mit einem
+    mit eigenen Feldern an oder starte mit einer von 20 Vorlagen und trag mit einem
     Tipp ein – auch im Widget und auf der Apple Watch. Kalender-Heatmap und
     Verlaufsdiagramme zeigen, wie es läuft; CSV-Import und -Export inklusive.
   description_en: >-
     Water, coffee, sleep, workouts, mood or anything else. Build your own trackers
-    with custom fields or start from one of 21 templates, then log with a single
+    with custom fields or start from one of 20 templates, then log with a single
     tap – also from a widget or your Apple Watch. A calendar heatmap and timeline
     charts show how it's going; CSV import and export included.
 
