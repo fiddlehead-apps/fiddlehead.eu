@@ -403,6 +403,12 @@ h1, h2, h3 {
   background: var(--accent, var(--fern));
   color: var(--surface);
 }
+/* The App Store link, once an app is live (appstore: in _data/apps.yml). */
+.button-primary {
+  background: var(--accent, var(--fern));
+  color: var(--surface);
+}
+.button-primary:hover { filter: brightness(1.1); }
 
 /* Footer */
 .site-footer {

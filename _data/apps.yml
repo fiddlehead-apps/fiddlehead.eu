@@ -1,5 +1,6 @@
 # Shared app info for the homepage cards and the app pages.
 # accent / accent_dark are the AccentColor values from each app's asset catalog.
+# appstore: the App Store link, once the app is live; the app page then shows a button for it.
 
 - slug: sola-tracker
   name_de: Sola Tracker
@@ -48,6 +49,7 @@
   name_en: Sola Birthdays
   accent: "#D63A5E"
   accent_dark: "#FF8AA3"
+  appstore: https://apps.apple.com/app/id6828817299
   repo: https://github.com/fiddlehead-apps/app_birthdays
   platforms_de: iPhone und iPad
   platforms_en: iPhone and iPad
