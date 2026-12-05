@@ -15,6 +15,9 @@ layout: default
   <p class="lead"><span lang="de">{{ app.description_de }}</span><span lang="en">{{ app.description_en }}</span></p>
   {{ content }}
   <ul class="buttons">
+    {%- if app.appstore %}
+    <li><a class="button button-primary" href="{{ app.appstore }}"><span lang="de">Im App Store laden</span><span lang="en">Get it on the App Store</span></a></li>
+    {%- endif %}
     <li><a class="button" href="{{ '/' | append: app.slug | append: '/support/' | relative_url }}">Support</a></li>
     <li><a class="button" href="{{ '/' | append: app.slug | append: '/privacy/' | relative_url }}"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></li>
     <li><a class="button" href="{{ app.repo }}"><span lang="de">Quellcode</span><span lang="en">Source code</span></a></li>
