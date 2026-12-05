@@ -51,8 +51,8 @@
   accent_dark: "#FF8AA3"
   appstore: https://apps.apple.com/app/id6828817299
   repo: https://github.com/fiddlehead-apps/app_birthdays
-  platforms_de: iPhone und iPad
-  platforms_en: iPhone and iPad
+  platforms_de: iPhone, iPad und Mac
+  platforms_en: iPhone, iPad and Mac
   tagline_de: Vergiss nie wieder einen Geburtstag.
   tagline_en: Never forget a birthday again.
   description_de: >-
