@@ -24,13 +24,14 @@ layout: default
   <h2 id="apps-heading" class="section-title">Apps</h2>
   <div class="cards">
     {%- for app in site.data.apps %}
-    <a class="card" href="{{ '/' | append: app.slug | append: '/' | relative_url }}" style="--accent: {{ app.accent }}; --accent-dark: {{ app.accent_dark }};">
+    <div class="card" style="--accent: {{ app.accent }}; --accent-dark: {{ app.accent_dark }};">
       <img class="card-icon" src="{{ '/assets/icons/' | append: app.slug | append: '.png' | relative_url }}" alt="" width="64" height="64">
-      <h3><span lang="de">{{ app.name_de }}</span><span lang="en">{{ app.name_en }}</span></h3>
+      <h3><a class="card-link" href="{{ '/' | append: app.slug | append: '/' | relative_url }}"><span lang="de">{{ app.name_de }}</span><span lang="en">{{ app.name_en }}</span></a></h3>
       <p class="card-tagline"><span lang="de">{{ app.tagline_de }}</span><span lang="en">{{ app.tagline_en }}</span></p>
       <p class="card-text"><span lang="de">{{ app.description_de }}</span><span lang="en">{{ app.description_en }}</span></p>
       <p class="card-platforms"><span lang="de">Für {{ app.platforms_de }}</span><span lang="en">For {{ app.platforms_en }}</span></p>
-    </a>
+      {% include store.html app=app %}
+    </div>
     {%- endfor %}
   </div>
 </section>

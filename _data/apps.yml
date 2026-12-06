@@ -1,4 +1,5 @@
 # Shared app info for the homepage cards and the app pages.
+# Apps without appstore / appstore_mac links are shown as "coming soon".
 # accent / accent_dark are the AccentColor values from each app's asset catalog.
 
 - slug: sola-tracker
@@ -49,21 +50,26 @@
   accent: "#D63A5E"
   accent_dark: "#FF8AA3"
   repo: https://github.com/fiddlehead-apps/app_birthdays
-  platforms_de: iPhone und iPad
-  platforms_en: iPhone and iPad
+  appstore: https://apps.apple.com/app/id6828817299
+  appstore_mac: https://apps.apple.com/app/id6828817299?platform=mac
+  platforms_de: iPhone, iPad und Mac
+  platforms_en: iPhone, iPad and Mac
   tagline_de: Vergiss nie wieder einen Geburtstag.
   tagline_en: Never forget a birthday again.
   description_de: >-
     Holt die Geburtstage aus deinen Kontakten in eine übersichtliche Liste: heute,
     die nächsten 7 Tage, dann nach Monaten. Erinnerungen kommen zum Wunschzeitpunkt,
-    Widgets für Home- und Sperrbildschirm zeigen, wer als Nächstes dran ist.
-    Geburtstage von Leuten, die nicht in deinen Kontakten stehen, trägst du von Hand
-    ein. Die Kontakte verlassen dein Gerät nie.
+    Widgets für Home- und Sperrbildschirm und den Mac-Schreibtisch zeigen, wer als
+    Nächstes dran ist. Geburtstage von Leuten, die nicht in deinen Kontakten stehen,
+    trägst du von Hand ein. Deine Daten verlassen dein Gerät nur, wenn du die
+    iCloud-Synchronisierung einschaltest – dann gehen die Geburtstage in deine eigene
+    iCloud.
   description_en: >-
     Gathers the birthdays from your contacts into a clear list: today, the next 7
-    days, then by month. Reminders arrive when you want them, and Home and Lock
-    Screen widgets show who's next. Add birthdays by hand for people who aren't in
-    your contacts. Your contacts never leave your device.
+    days, then by month. Reminders arrive when you want them, and widgets for the Home
+    Screen, Lock Screen and Mac desktop show who's next. Add birthdays by hand for
+    people who aren't in your contacts. Your data only leaves your device if you turn
+    on iCloud sync – then your birthdays go to your own iCloud.
 
 - slug: sola-reader
   name_de: Sola Reader

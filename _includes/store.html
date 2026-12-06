@@ -1,0 +1,12 @@
+{%- if include.app.appstore or include.app.appstore_mac %}
+<ul class="buttons store">
+  {%- if include.app.appstore %}
+  <li><a class="button" href="{{ include.app.appstore }}"><span lang="de">App Store für iPhone &amp; iPad</span><span lang="en">App Store for iPhone &amp; iPad</span></a></li>
+  {%- endif %}
+  {%- if include.app.appstore_mac %}
+  <li><a class="button" href="{{ include.app.appstore_mac }}">Mac App Store</a></li>
+  {%- endif %}
+</ul>
+{%- else %}
+<p class="store"><span class="soon"><span lang="de">Demnächst im App Store</span><span lang="en">Coming soon to the App Store</span></span></p>
+{%- endif %}

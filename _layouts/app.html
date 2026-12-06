@@ -13,6 +13,7 @@ layout: default
 
 <div class="wrap prose" style="--accent: {{ app.accent }}; --accent-dark: {{ app.accent_dark }};">
   <p class="lead"><span lang="de">{{ app.description_de }}</span><span lang="en">{{ app.description_en }}</span></p>
+  {% include store.html app=app %}
   {{ content }}
   <ul class="buttons">
     <li><a class="button" href="{{ '/' | append: app.slug | append: '/support/' | relative_url }}">Support</a></li>
