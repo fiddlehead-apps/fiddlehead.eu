@@ -113,3 +113,24 @@
     searchable PDFs in a folder you choose. Apple Intelligence reads title, sender,
     date and amount and names the file after your template. Photos and existing PDFs
     can be cleaned up too. Everything runs on your device.
+
+- slug: sola-path
+  name_de: Sola Path
+  name_en: Sola Path
+  accent: "#B8862B"
+  accent_dark: "#E0AE52"
+  repo: https://github.com/fiddlehead-apps/app_path
+  platforms_de: iPhone
+  platforms_en: iPhone
+  tagline_de: Dein privates Ortstagebuch – Orte, Städte und Wege, auf deinem iPhone.
+  tagline_en: Your private location diary – places, cities and trips, on your iPhone.
+  description_de: >-
+    Zeichnet im Hintergrund stromsparend auf, wo du warst und wie du unterwegs
+    warst, benennt Orte und Städte mit Apple Karten und zeigt Wochenrückblick und
+    Statistik. Markiere, wen du getroffen hast, und nimm deine Google-Zeitachse mit.
+    Kein Konto, kein Server – dein Verlauf bleibt auf deinem iPhone.
+  description_en: >-
+    Records in the background, with little battery, where you went and how you
+    travelled, names places and cities with Apple Maps, and shows a weekly recap and
+    statistics. Tag the people you met and bring your Google Timeline. No account,
+    no server – your history stays on your iPhone.
