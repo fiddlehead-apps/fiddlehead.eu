@@ -8,6 +8,7 @@
   accent: "#D2621A"
   accent_dark: "#FFA25E"
   repo: https://github.com/fiddlehead-apps/app_tracker
+  appstore: https://apps.apple.com/app/id6840085942
   platforms_de: iPhone, iPad und Apple Watch
   platforms_en: iPhone, iPad and Apple Watch
   tagline_de: Zähl und verfolge, was dir wichtig ist – schnell und ohne Schnickschnack.
@@ -29,6 +30,7 @@
   accent: "#2446D8"
   accent_dark: "#8BA3FF"
   repo: https://github.com/fiddlehead-apps/app_slideshow
+  appstore: https://apps.apple.com/app/id6840409559
   platforms_de: iPhone, iPad und Mac
   platforms_en: iPhone, iPad and Mac
   tagline_de: Zeig deine Fotos als ruhige, schöne Diashow.
